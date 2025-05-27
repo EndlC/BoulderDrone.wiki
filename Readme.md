@@ -7,19 +7,19 @@ In my video I talk in detail about the design process, but here I also wanted to
 
 Drone Parts List:
 
-1x SpeedyBee F405 Mini BLS 35A 20x20 Stack https://www.speedybee.com/speedybee-f405-mini-bls-35a-20x20-stack/
-1x SpeedyBee Nano 2.4G ExpressLRS RX https://www.speedybee.com/speedybee-nano-2-4g-expresslrs-elrs-receiver/
-1x BetaFPV ELRS Micro TX Module 2.4G https://betafpv.com/products/elrs-micro-tx-module?variant=39652634722438
-4x Darwin 1104 4300KV Brushless Motor https://darwinfpv.com/products/darwin-1104-4300kv-brushless-motor?variant=41360594895023
-1x Walksnail WS-M181 GPS
-1x XT30 male and female connector
-4 propellers set, can be anywhere from 2,5 to 3,5 inch (I used the HQ Prop T3x1.8x3 Tri-Blade 3” in the video, and also HQ PROP T3.5X2.2X2 BI-BLADE 3.5" for better efficiency)
-3S Battery Pack that can deliver around 15A (I used DIY Sony VTC5A 3S Packs)
-FlyFishRC Battery strap 15x250mm (Can be any brand, just similar dimensions)
-1x GEPRC ELRS Nano Receiver 868Mhz (It can be BetaFPV too, the brand doesn't really matter)
-1x BetaFPV ELRS Micro TX Module 868Mhz
-Additional WS2812B 5V (12cm Strip, 7 LEDs)
-Additional camera RunCam Thumb Pro W
+- 1x SpeedyBee F405 Mini BLS 35A 20x20 Stack https://www.speedybee.com/speedybee-f405-mini-bls-35a-20x20-stack/
+- 1x SpeedyBee Nano 2.4G ExpressLRS RX https://www.speedybee.com/speedybee-nano-2-4g-expresslrs-elrs-receiver/
+- 1x BetaFPV ELRS Micro TX Module 2.4G https://betafpv.com/products/elrs-micro-tx-module?variant=39652634722438
+- 4x Darwin 1104 4300KV Brushless Motor https://darwinfpv.com/products/darwin-1104-4300kv-brushless-motor?variant=41360594895023
+- 1x Walksnail WS-M181 GPS
+- 1x XT30 male and female connector
+- 4 propellers set, can be anywhere from 2,5 to 3,5 inch (I used the HQ Prop T3x1.8x3 Tri-Blade 3” in the video, and also HQ PROP T3.5X2.2X2 BI-BLADE 3.5" for better efficiency)
+- 3S Battery Pack that can deliver around 15A (I used DIY Sony VTC5A 3S Packs)
+- FlyFishRC Battery strap 15x250mm (Can be any brand, just similar dimensions)
+- 1x GEPRC ELRS Nano Receiver 868Mhz (It can be BetaFPV too, the brand doesn't really matter)
+- 1x BetaFPV ELRS Micro TX Module 868Mhz
+- Additional WS2812B 5V (12cm Strip, 7 LEDs)
+- Additional camera RunCam Thumb Pro W
 
 Couple additional notes
 
